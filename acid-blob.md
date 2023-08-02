@@ -8,6 +8,12 @@ An acid blob:
 * has [AC](armor-class) of 8.
 * does not attack players.
 * is acidic.
+
+An acid blob corpse:
+
+* has no chance of generating naturally.
+* takes 3 turns to eat.
+* has nutrition of 30.
 * is [poisonous](poison).
 * conveys no resistances.
 
