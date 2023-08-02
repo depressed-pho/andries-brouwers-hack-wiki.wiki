@@ -11,7 +11,7 @@ An acid blob:
 * is [poisonous](poison).
 * conveys no resistances.
 
-The acid blob, `a`, is a [monster](monsters) in [Hack](./). It is the only acidic monster in the game. Acid blobs do no damage on their own, but have an acid-splashing [passive attack](passive-attack) (1d6 damage; 1 in 2 chance) that can [corrode](corrode) [weapons](weapons) (1 in 6 chance) and [armors](armors) (1 in 60 chance).
+The acid blob, `a`, is a [monster](monsters) in [Hack](./). It is the only acidic monster in the game. Acid blobs do no damage on their own, but have an acid-splashing [passive attack](passive-attack) (1d6 damage; 1 in 2 chance) that can [corrode](corrode) [weapons](weapons) (1 in 6 chance) and [armor](armor) (1 in 60 chance).
 
 Acid blob [corpses](corpse) do not become [tainted](tainted) from aging. Eating an acid blob's corpse will deal 1d15 damage and decrease the [strength](strength) of the player by 1d4 unless they have a [poison resistance](poison). Eating them also cures [stoning](stoning).
 
