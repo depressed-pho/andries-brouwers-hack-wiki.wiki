@@ -10,7 +10,7 @@
 * `0` [Balls](balls)
 * `_` [Chains](chains)
 * `` ` `` [Rocks](rocks)
-* `[` [Armors](armors)
+* `[` [Armor](armor)
 * `!` [Potions](potions)
 * `?` [Scrolls](scrolls)
 * `/` [Wands](wands)
