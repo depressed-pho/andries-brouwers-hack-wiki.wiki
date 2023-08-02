@@ -55,4 +55,4 @@ The following monsters leave corpses that grants poison resistance when eaten:
 * `k` [killer bee](killer-bee)
 * `s` [scorpion](scorpion)
 
-Eating one of these will always grant the player a permanent immunity against poison. This is the only way to obtain a poison resistance in this game. Note, however, that poison resistance does _not_ affect [potions of sickness](potion-of-sickness) possibly due to a bug. Drinking them still damages strength and HP.
+Eating one of these will always grant the player a permanent immunity against poison. This is the only way to obtain a poison resistance in this game. Note, however, that poison resistance does _not_ affect [potions of sickness](potion-of-sickness) possibly due to a bug: drinking them still damages strength and HP.
