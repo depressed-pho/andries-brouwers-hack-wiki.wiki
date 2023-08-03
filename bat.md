@@ -5,7 +5,7 @@ A bat:
 * has symbol `B`.
 * has [monster level](monster-level) of 1.
 * has [speed](speed) of 22.
-* has [armor-class](armor-class) of 8.
+* has [AC](armor-class) of 8.
 * attacks players with 1d4.
 
 A bat corpse:
