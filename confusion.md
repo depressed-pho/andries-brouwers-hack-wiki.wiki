@@ -49,7 +49,7 @@ Reading unknown scrolls while confused can help identify them. However, there ar
 * [Scroll of remove curse](scroll-of-remove-curse): All of your worn and wielded items will be cursed.
 * [Scroll of genocide](scroll-of-genocide): [Instadeath](instadeath).
 * [Scroll of light](scroll-of-light): Darkens the area around you instead of lighting it up.
-* [Scroll of identify](scroll-of-identify): Identifies the scroll you just read as a scroll of identify, and nothing else.
+* [Scroll of identify](scroll-of-identify): Identifies the scroll you just read as a scroll of identify, but nothing else.
 * [Scroll of magic mapping](scroll-of-mapping): Each unrevealed cell of the current level will have 6 in 7 chance of failing to be mapped.
 * [Scroll of fire](scroll-of-fire): Lose one hit point even if you are fire resistant.
 
