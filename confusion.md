@@ -15,7 +15,7 @@ If you are trying to confuse yourself, be aware that many of these actions have 
 * Eating [bat](bat) corpse will confuse the player for 50 turns.
 * Quaffing a [potion of booze](potion-of-booze) will confuse the player for 3d8 turns.
 * Quaffing a [potion of confusion](potion-of-confusion) will confuse the player for 7d16 turns.
-* Being affected by vapors of a [potion of confusion](potion-of-confusion) or [booze](potion-of-booze) may confuse the player up to 4 turns.
+* Being affected by vapors of a [potion of confusion](potion-of-confusion) or [booze](potion-of-booze) may confuse the player for up to 4 turns.
 
 ## Cures
 
