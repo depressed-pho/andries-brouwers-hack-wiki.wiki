@@ -11,7 +11,6 @@ An acid blob:
 
 An acid blob corpse:
 
-* has no chance of generating naturally.
 * takes 1 turn to eat.
 * has weight of 3.
 * has nutrition of 30.
