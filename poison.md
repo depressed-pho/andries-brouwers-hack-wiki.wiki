@@ -1,6 +1,6 @@
 # Poison
 
-Poison is one of the most annoying hazards of the early game for any player who has not yet gained immunity to it.
+**Poison** is one of the most annoying hazards of the early game for any player who has not yet gained immunity to it.
 
 There are many ways in which a [Hack](./) character will come into contact with poison. Some monsters such as [killer bees](killer-bee) have a poisonous sting or bite. Poison is also used in many of the traps in the dungeon. Certain kinds of [corpses](corpses) are poisonous, and cause 1 to 15 HP and 1 to 4 strength loss when eaten, but never [instadeath](instadeath), though the HP loss may be enough to kill a player with low health.
 
