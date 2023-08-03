@@ -35,6 +35,13 @@ While reading most scrolls when confused exhibits harmful or useless effects, th
 * [Scroll of teleportation](scroll-of-teleportation): Level-teleports you.
 * [Scroll of gold detection](scroll-of-gold-detection): You detect [traps](traps) instead of [gold](gold) on the current level.
 * [Scroll of food detection](scroll-of-food-detection): You detect [potions](potions) instead of [food](food) on the current level.
+
+### Reduced harms
+
+Reading some harmful scrolls while confused results in reduced harm:
+
+* [Scroll of damage weapon](scroll-of-damage-weapon): Makes your wielded weapon _non-rustproof_. Causes no effects to its enchantment level.
+* [Scroll of destroy armor](scroll-of-destroy-armor): Makes one random worn armor _non-rustproof_. This is harmful if you intend to destroy your armor for some reason, but is useful when you read an unidentified scroll and it turns out to be [destroy armor](scroll-of-destroy-armor).
 * [Scroll of amnesia](scroll-of-amnesia): Reduces the chance of cells getting unrevealed from 100% to 6 in 7.
 * [Scroll of punishment](scroll-of-punishment): You feel guilty but don't get punished.
 
@@ -42,8 +49,6 @@ While reading most scrolls when confused exhibits harmful or useless effects, th
 
 Reading unknown scrolls while confused can help identify them. However, there are, as expected, certain risks involved:
 
-* [Scroll of damage weapon](scroll-of-damage-weapon): Makes your wielded weapon _non-rustproof_. Causes no effects to its enchantment level.
-* [Scroll of destroy armor](scroll-of-destroy-armor): Makes one random worn armor _non-rustproof_. This is harmful if you intend to destroy your armor for some reason, but is useful when you read an unidentified scroll and it turns out to be [destroy armor](scroll-of-destroy-armor).
 * [Scroll of confuse monster](scroll-of-confuse-monster): Makes your confusion up to 100 turns last longer.
 * [Scroll of scare monster](scroll-of-scare-monster): Monsters that can see the player will regain courage if [scared](scared), be defrosted if [frozen](frozen), and wake up if [sleeping](sleeping).
 * [Scroll of remove curse](scroll-of-remove-curse): All of your worn and wielded items will be cursed.
