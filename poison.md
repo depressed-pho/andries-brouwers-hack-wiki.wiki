@@ -80,7 +80,7 @@ Repeated exposure to poison at the beginning of the game is likely to reduce you
 
 You can hurl poisonous [missiles](missiles) yourself. Missiles become poisoned if [dipped](dip) into a [potion of sickness](potion-of-sickness)—[arrows](arrow), [crossbow bolts](crossbow-bolts), and [darts](dart) may be poisoned this way. This process can be repeated at most 6 times, and each layer of poison does an additional 1 damage.
 
-### Food poisoning versus poisonous corpses
+## Food poisoning versus poisonous corpses
 
 Differences between [food poisoning](food-poisoning) and poisoning from poisonous corpses:
 
