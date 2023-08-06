@@ -8,3 +8,4 @@
 | `H` | [hobgoblin](hobgoblin) ||
 | `J` | [jackal](jackal) ||
 | `K` | [kobold](kobold) | [Poisonous](poison) |
+| `L` | [leprechaun](leprechaun) | Steals [gold](gold), conveys [teleportitis](teleportitis) |
