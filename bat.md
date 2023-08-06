@@ -11,12 +11,12 @@ A bat:
 A bat corpse:
 
 * takes 1 turn to eat.
-* has weight of 3.
-* has nutrition of 30.
+* has [weight](weight) of 3.
+* has [nutrition](nutrition) of 30.
 * causes [confusion](confusion) for 50 turns when eaten.
 * conveys no resistances.
 
-The bat, B, is a type of [monster](monster) that appears in [Hack](./).
+The bat, `B`, is a type of [monster](monster) that appears in [Hack](./).
 
 Bats will flit erratically about the dungeon, even when hostile towards the player: there is a 1⁄3 chance of the monster moving in a random direction, rather than approaching you.
 

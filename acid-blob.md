@@ -12,8 +12,8 @@ An acid blob:
 An acid blob corpse:
 
 * takes 1 turn to eat.
-* has weight of 3.
-* has nutrition of 30.
+* has [weight](weight) of 3.
+* has [nutrition](nutrition) of 30.
 * is [poisonous](poison).
 * conveys no resistances.
 
