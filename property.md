@@ -52,7 +52,7 @@ There are no sources that provide any of these properties as an intrinsic, but t
 | [levitation](levitation) | You float in the air, and cannot reach the floor. However, you can pass over [trap doors](trap-door) and [pits](pit). Obtained by wearing a [ring of levitation](ring-of-levitation) or quaffing a [potion of levitation](potion of levitation). |
 | [protection from shape changers](protection-from-shape-changers) | Forces [chameleons](chameleon) to stay in normal form, obtained by wearing a [ring of protection from shape changers](ring-of-protection-from-shape-changers). |
 | [regeneration](regeneration) | Increases the rate of recovery of your [hit points](hit-point), obtained by wearing a [ring of regeneration](ring-of-regeneration). |
-| [searching](searching) | Automatically [search squares] around you, increasing the chance that you notice hidden doors or traps. Obtained by wearing a [ring of searching](ring-of-searching). |
+| [searching](searching) | Automatically [search squares](search-squares) around you, increasing the chance that you notice hidden doors or traps. Obtained by wearing a [ring of searching](ring-of-searching). |
 | [teleport control](teleport-control) | When you teleport, allows you to choose your destination square. Obtained by wearing a [ring of teleport control](ring-of-teleport-control). |
 | [warning](warning) | Labels unseen, undetected nearby monsters with a danger indicator from 1 to 5. Obtained by wearing a [ring of warning](ring-of-warning). |
 
