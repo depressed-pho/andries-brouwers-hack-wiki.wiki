@@ -8,14 +8,14 @@ A hobgoblin:
 * has [AC](armor-class) of 5.
 * attacks player with 1d8.
 
-A gnome corpse:
+A hobgoblin corpse:
 
 * takes 2 turns to eat.
 * has [weight](weight) of 20.
 * has [nutrition](nutrition) of 200.
 * conveys no resistances.
 
-The gnome, `H`, is a [monster](monsters) in [Hack](./).
+The hobgoblin, `H`, is a [monster](monsters) in [Hack](./).
 
 
 ## Strategy
