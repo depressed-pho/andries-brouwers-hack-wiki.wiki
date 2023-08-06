@@ -2,7 +2,7 @@
 
 A **property** is any of several on-or-off traits of the player or a [monster](monsters). Properties include the resistances, the effects of [rings](rings), the temporary effects of certain [potions](potions), negative effects (as [confusion](confusion), [stoning](stoning)), and others. A property may be **intrinsic** or **extrinsic**.
 
-Intrinsic and extrinsic properties are binary; you either have it or you don't. Thus numerical traits (as [strengh](strength), [luck](luck), etc.) are not properties in this sense.
+Intrinsic and extrinsic properties are binary; you either have it or you don't. Thus numerical traits (as [strength](strength), [luck](luck), etc.) are not properties in this sense.
 
 
 ## Intrinsic versus extrinsic
