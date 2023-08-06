@@ -1,5 +1,5 @@
 * [Home](./)
 * [Roles](roles)
 * [Monsters](monsters)
-* [In/Extrinsics](property#List of properties)
+* [In/Extrinsics](property#list-of-properties)
 * [Items](items)
