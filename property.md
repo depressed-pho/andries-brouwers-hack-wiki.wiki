@@ -65,7 +65,7 @@ You may receive any of these properties in this table as a temporary intrinsic, 
 | --- | --- |
 | [confusion](confusion) | Movement commands may cause you to step in a random direction. You will mispronounce scrolls you read. Incurred by eating [bats](bat). |
 | [blindness](blindness) | Disables your eyes, blocking your sight. Incurred by quaffing [potions of blindness](potion-of-blindness). |
-| [paralysis](paralysis) | You become immobile and miss a number of turns, incurred by quaffing [potions of paralysis](potion of paralysis). |
+| [paralysis](paralysis) | You become immobile and miss a number of turns, incurred by quaffing [potions of paralysis](potion-of-paralysis). |
 | [slippery fingers](slippery-fingers) | Causes wielded objects to drop from your graps, incurred by eating [tins](tin) of salmon. |
 
 
