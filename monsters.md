@@ -7,3 +7,4 @@
 | `G` | [gnome](gnome) ||
 | `H` | [hobgoblin](hobgoblin) ||
 | `J` | [jackal](jackal) ||
+| `K` | [kobold](kobold) | [Poisonous](poison) |
