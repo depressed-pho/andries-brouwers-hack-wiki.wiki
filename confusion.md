@@ -42,7 +42,7 @@ Reading some harmful scrolls while confused results in reduced harm:
 
 * [Scroll of damage weapon](scroll-of-damage-weapon): Makes your wielded weapon _non-rustproof_. Causes no effects to its enchantment level.
 * [Scroll of destroy armor](scroll-of-destroy-armor): Makes one random worn armor _non-rustproof_. This is harmful if you intend to destroy your armor for some reason, but is useful when you read an unidentified scroll and it turns out to be [destroy armor](scroll-of-destroy-armor).
-* [Scroll of amnesia](scroll-of-amnesia): Reduces the chance of cells getting unrevealed from 100% to 6 in 7.
+* [Scroll of amnesia](scroll-of-amnesia): Reduces the chance of squares getting unrevealed from 100% to 6 in 7.
 * [Scroll of punishment](scroll-of-punishment): You feel guilty but don't get punished.
 
 ### Risks
@@ -55,7 +55,7 @@ Reading unknown scrolls while confused can help identify them. However, there ar
 * [Scroll of genocide](scroll-of-genocide): [Instadeath](instadeath).
 * [Scroll of light](scroll-of-light): Darkens the area around you instead of lighting it up.
 * [Scroll of identify](scroll-of-identify): Identifies the scroll you just read as a scroll of identify, but nothing else.
-* [Scroll of magic mapping](scroll-of-mapping): Each unrevealed cell of the current level will have 6 in 7 chance of failing to be mapped.
+* [Scroll of magic mapping](scroll-of-mapping): Each unrevealed squares of the current level will have 6 in 7 chance of failing to be mapped.
 * [Scroll of fire](scroll-of-fire): Lose one hit point even if you are fire resistant.
 
 Scrolls that are supposed to identify themselves when read, remain unidentified when read while confused.
