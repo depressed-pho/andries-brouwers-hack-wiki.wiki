@@ -6,3 +6,4 @@
 | `B` | [bat](bat) | Corpse conveys temporary confusion |
 | `G` | [gnome](gnome) ||
 | `H` | [hobgoblin](hobgoblin) ||
+| `J` | [jackal](jackal) ||
